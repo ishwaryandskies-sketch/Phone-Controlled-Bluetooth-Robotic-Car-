@@ -1,2 +1,45 @@
 # Phone-Controlled-Bluetooth-Robotic-Car-
-A Phone-Controlled Bluetooth Robotic Car is an Arduino-based project that allows users to control a robotic vehicle wirelessly using a smartphone. Using an HC-05 Bluetooth module and an L298N motor driver, the car performs forward, reverse, left, right, and stop movements through simple mobile commands. The project is simulated using Mokxi.
+Phone-Controlled Bluetooth Robotic Car
+
+Project Overview
+
+This project demonstrates a Bluetooth-controlled robotic car using Arduino Uno, an HC-05 Bluetooth module and an L298N motor driver.
+
+The system is designed to receive movement commands and control the direction of the robotic car.
+
+Main Components
+
+- Arduino Uno
+- HC-05 Bluetooth module
+- L298N Motor Driver
+- DC Motors
+- Robotic Car Chassis
+
+Features
+
+- Forward movement
+- Reverse movement
+- Left turn
+- Right turn
+- Stop
+
+Software and Tools
+
+- Arduino IDE
+- Mokxi Circuit Simulator
+
+Project Files
+
+- "sketch.ino" – Arduino source code
+- "diagram.json" – Circuit configuration
+- "screenshots/" – Project screenshots
+
+Simulation
+
+This project was developed and tested using the Mokxi virtual circuit simulation environment.
+
+Note: This repository contains a virtual simulation. It does not claim physical hardware implementation or real mobile Bluetooth pairing.
+
+Author Ishwarya S
+
+Project: Phone-Controlled Bluetooth Robotic Car
